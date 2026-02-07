@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 80">
+  <rect width="350" height="80" fill="transparent"/>
+  <!-- ERA in Green -->
+  <text x="10" y="55" font-family="Arial, sans-serif" font-weight="bold" font-size="40" fill="#009e49">ERA</text>
+  <!-- InfoTech Ltd in Dark Blue/Grey -->
+  <text x="110" y="55" font-family="Arial, sans-serif" font-weight="normal" font-size="30" fill="#2c3e50">InfoTech Ltd</text>
+  <!-- Optional: A small graphical element or tagline if needed, but keeping it clean is better -->
+</svg>
